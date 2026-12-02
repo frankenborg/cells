@@ -1,0 +1,5 @@
+/* Franken footer: shared look; every seed keeps it. */
+.franken-foot { margin: 40px auto 0; padding: 18px 16px 26px; text-align: center; font: 500 13px/1.6 system-ui, sans-serif; color: #9a9a9a; }
+.franken-foot a { color: #FFB06D; text-decoration: none; }
+.franken-foot a:hover { text-decoration: underline; }
+.franken-foot .mutate { display: inline-block; margin-bottom: 8px; padding: 9px 18px; border-radius: 99px; background: linear-gradient(90deg, #FF7369, #FFB06D); color: #111 !important; font-weight: 700; }

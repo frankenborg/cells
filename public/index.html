@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Crowd Grid — own a cell, change the world</title>
+  <meta name="description" content="Every visitor owns one cell and gives it a rule. Watch civilizations emerge.">
+  <meta name="theme-color" content="#08090c">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="franken.css">
+</head>
+<body>
+  <header class="bar">
+    <div><b>Crowd Grid</b> <span class="muted">· day <span id="day">0</span></span></div>
+    <div class="muted" id="pop"></div>
+  </header>
+  <div class="layout">
+    <div class="board"><canvas id="grid" aria-label="The world grid. Tap a free cell to claim it."></canvas></div>
+    <aside class="panel" id="panel"></aside>
+  </div>
+  <footer class="franken-foot">
+    <a class="mutate" href="https://chat.franken.live/#/seed/cells">🧬 Mutate this world</a><br>
+    Built by the crowd with AI · <a href="https://github.com/frankenborg/cells">source (AGPLv3)</a> · <a href="https://frankenborg.com">Frankenborg</a>
+  </footer>
+  <script src="world.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
